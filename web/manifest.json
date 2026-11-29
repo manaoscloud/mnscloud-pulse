@@ -1,7 +1,7 @@
 {
   "name": "MNSCloud Pulse",
   "short_name": "Pulse",
-  "id": ".",
+  "id": "/mnscloud-pulse",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
