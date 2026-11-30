@@ -3,14 +3,14 @@
   "repository": "manaoscloud/mnscloud-pulse",
   "channels": {
     "stable": {
-      "version": "1.0.14",
-      "ref": "v1.0.14",
-      "releasedAt": "2026-10-26T07:47:27Z",
+      "version": "1.0.47",
+      "ref": "v1.0.47",
+      "releasedAt": "2026-11-30T00:18:02Z",
       "minimumVersion": "1.0.0",
       "artifact": {
-        "name": "mnscloud-pulse-web-v1.0.14.tar.gz",
-        "sha256": "ae804d25ac16747a981e38c1f7c5f051aca4264b04e276678a6636a879df5cb0",
-        "sizeBytes": 14123234,
+        "name": "mnscloud-pulse-web-v1.0.47.tar.gz",
+        "sha256": "df2f1264bd9ec8e1a3809784f24b9c988c0f97b1a79a13beed480f870fd40e62",
+        "sizeBytes": 14968016,
         "contentType": "application/gzip"
       }
     }
